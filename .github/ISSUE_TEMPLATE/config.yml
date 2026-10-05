@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions or general discussion
+    url: https://github.com/rebeccaaliciadreaver-ui/skills-migrate-ado-repository/discussions
+    about: Please ask general questions here instead of opening an issue.
